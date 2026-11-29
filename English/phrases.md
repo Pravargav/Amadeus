@@ -144,3 +144,5 @@ get anxious(instead of getting tension or tensed as 'tensed' is not even present
 
 
 on a whole(overall)
+
+non-deterministic(Artificial Intelligence)
