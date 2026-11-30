@@ -56,13 +56,13 @@
 
 -> The journey alone feels good.
 
+-> There are 200 students in my class alone(only in my class).
+
 -> This reason alone is enough
 
 -> The mistake alone caused the problem
 
 -> The book alone can teach you the basics
-
--> There are 200 students in my class alone(only in my class).
 
 ---
 
