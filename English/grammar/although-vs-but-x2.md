@@ -180,10 +180,4 @@ Which sentences are correct?
 
 > **Clause + but + Clause**
 
-### Golden Rule
 
-❌ Although ..., but ...
-
-✅ Although ..., ...
-
-✅ ..., but ...
