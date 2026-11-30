@@ -16,53 +16,7 @@
 | She said that she was busy. | She decided to leave. |
 | We believe that it will work. | We hope to succeed. |
 
----
 
-## Common Verbs with "That"
-
-These verbs are often followed by **that + clause**:
-
-- know
-- think
-- believe
-- say
-- claim
-- report
-- understand
-- explain
-
-### Examples
-
-✅ I know **that he is right**.
-
-✅ She said **that she would come**.
-
-✅ We believe **that the project will succeed**.
-
----
-
-## Common Verbs with "To"
-
-These verbs are often followed by **to + verb**:
-
-- want
-- need
-- hope
-- plan
-- decide
-- try
-- agree
-- refuse
-
-### Examples
-
-✅ I want **to learn English**.
-
-✅ She decided **to leave early**.
-
-✅ They hope **to win**.
-
----
 
 ## When Both Are Possible
 
