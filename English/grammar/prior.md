@@ -12,6 +12,5 @@ usually when talking about time.)-meaning before.
 
 -> My prior experience helped me.(As an adjective (most common))-means earlier / previous
 
--> She has prior knowledge of the topic.(As an adjective (most common))-means earlier / previ
-ous
+-> She has prior knowledge of the topic.(As an adjective (most common))-means earlier / previous
 
