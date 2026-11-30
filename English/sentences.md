@@ -1,5 +1,7 @@
 -> Are you alright? 
 
+-> Did he go to the office?
+
 -> Are you feeling better now? 
 
 -> The tyres sank into the ground under the truck's weight.
