@@ -1,4 +1,6 @@
-## Conditionals using timelines + tenses
+## Conditionals using timelines + tenses 
+
+-> **If + v1/v2/had+v3* - only 3 possibilities after if v1 or v2 or had + v3  
 
 Let's use the same situation:
 
