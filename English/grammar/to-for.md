@@ -23,8 +23,10 @@ Usually followed by:
 Shows **purpose, benefit, reason, or duration**.
 
 Usually followed by:
-- a **noun**
+
 - a **verb + ing**
+- a **noun**
+
 
 ### Pattern
 - for + noun
