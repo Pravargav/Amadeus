@@ -1,28 +1,37 @@
-
-
-# Pretend To vs Pretend That
+# Pretend To vs. Pretend That
 
 ## A Simple Rule
 
-- **Pretend to + verb** → used when pretending to perform an action or be something.
-- **Pretend that + clause** → used when pretending a situation or fact is true.
+- **Pretend to + verb** → used when pretending to do an action or to be something.
+- **Pretend that + clause** → used when pretending a situation, fact, or idea is true.
 
 ---
 
-## Basic Pattern
+## Basic Patterns
+
+| Pattern | Structure | Example |
+|----------|-----------|----------|
+| Pretend to + verb | pretend to + base verb | He pretended to sleep. |
+| Pretend to be + noun/adjective | pretend to be + noun/adjective | She pretended to be sick. |
+| Pretend that + clause | pretend that + subject + verb | He pretended that he was asleep. |
+
+---
+
+## Common Examples
 
 | Pretend To | Pretend That |
 |------------|--------------|
-| Pretend to + verb | Pretend that + clause |
 | He pretended to sleep. | He pretended that he was asleep. |
 | She pretended to work. | She pretended that she was working. |
 | They pretended to be happy. | They pretended that they were happy. |
 
+In these examples, both forms have nearly the same meaning.
+
 ---
 
-## When They Are Interchangeable
+# When They Are Interchangeable
 
-Often both forms express the same idea.
+Often **pretend to** and **pretend that** can express the same idea.
 
 ### Example 1
 
@@ -30,7 +39,7 @@ Often both forms express the same idea.
 
 ✅ He pretended that he was asleep.
 
-**Same meaning.**
+**Both are correct.**
 
 ---
 
@@ -40,7 +49,7 @@ Often both forms express the same idea.
 
 ✅ She pretended that she was sick.
 
-**Same meaning.**
+**Both are correct.**
 
 ---
 
@@ -50,13 +59,15 @@ Often both forms express the same idea.
 
 ✅ They pretended that they were friends.
 
-**Same meaning.**
+**Both are correct.**
 
 ---
 
-## Key Difference
+# Key Difference
 
-### Pretend To = Shorter and More Natural
+## Pretend To = Action or Role
+
+This form is usually shorter and more natural.
 
 ✅ He pretended to be busy.
 
@@ -64,11 +75,15 @@ Often both forms express the same idea.
 
 ✅ They pretended to understand.
 
-This is the form used most often in everyday English.
+✅ The child pretended to be a superhero.
+
+This is the form most commonly used in everyday English.
 
 ---
 
-### Pretend That = Emphasizes the Situation
+## Pretend That = Entire Situation or Fact
+
+This form emphasizes the imagined situation.
 
 ✅ He pretended that he was busy.
 
@@ -76,17 +91,21 @@ This is the form used most often in everyday English.
 
 ✅ They pretended that they understood everything.
 
-This sounds slightly more formal or descriptive.
+✅ Let's pretend that we're on a beach.
+
+It often sounds slightly more formal or descriptive.
 
 ---
 
-## When "Pretend That" Is Necessary
+# When "Pretend That" Is Better or Necessary
 
-Use **that + clause** when expressing a complete imaginary situation.
+Use **pretend that + clause** when you want to express a complete imaginary situation.
 
 ### Example 1
 
 ✅ Let's pretend that we are astronauts.
+
+✅ Let's pretend we are astronauts. *(also common)*
 
 ❌ Let's pretend to astronauts.
 
@@ -96,7 +115,9 @@ Use **that + clause** when expressing a complete imaginary situation.
 
 ✅ He pretended that he had never met me.
 
-❌ He pretended to have never met me. *(possible but less natural in many contexts)*
+✅ He pretended never to have met me.
+
+Both are correct, but the **that-clause** is often clearer.
 
 ---
 
@@ -106,17 +127,19 @@ Use **that + clause** when expressing a complete imaginary situation.
 
 ❌ She pretended to nothing had happened.
 
+The second sentence is grammatically impossible.
+
 ---
 
-## Converting Between Them
+# Converting Between Them
 
-### Pretend To → Pretend That
+## Pretend To → Pretend That
 
-**Pattern:**
+### Pattern
 
-> Pretend to + Verb
+> Pretend to + verb
 
-**Example:**
+### Example
 
 He pretended to be sick.
 
@@ -126,13 +149,13 @@ He pretended that he was sick.
 
 ---
 
-### Pretend That → Pretend To
+## Pretend That → Pretend To
 
-**Pattern:**
+### Pattern
 
-> Pretend that + Subject + Verb
+> Pretend that + subject + verb
 
-**Example:**
+### Example
 
 She pretended that she was studying.
 
@@ -142,19 +165,33 @@ She pretended to be studying.
 
 ---
 
-## Special Cases
+# Special Cases
 
-### Pretend To Be
+## Pretend To Be
+
+Use this structure with nouns and adjectives.
+
+### Nouns
 
 ✅ He pretended to be a doctor.
 
-✅ She pretended to be asleep.
+✅ The child pretended to be a pirate.
 
-✅ The child pretended to be a superhero.
+✅ She pretended to be a teacher.
+
+### Adjectives
+
+✅ She pretended to be happy.
+
+✅ He pretended to be sick.
+
+✅ They pretended to be angry.
 
 ---
 
-### Pretend That
+## Pretend That
+
+Useful for role-play, imagination, and hypothetical situations.
 
 ✅ Pretend that you're a pilot.
 
@@ -162,27 +199,117 @@ She pretended to be studying.
 
 ✅ Pretend that you don't know me.
 
-Useful for imagination, role-play, and hypothetical situations.
+✅ Pretend that we're living on Mars.
 
 ---
 
-## Quick Memory Trick
+# The Three Main Patterns
 
-### Pretend To = Action / Role
-
-- Pretend to sleep.
-- Pretend to work.
-- Pretend to be sick.
-
-### Pretend That = Entire Situation
-
-- Pretend that you are a king.
-- Pretend that nothing happened.
-- Pretend that we're on a beach.
+| Pattern | Meaning | Example |
+|----------|---------|---------|
+| Pretend to + verb | Act as if performing an action | She pretended to sleep when her mother entered the room. |
+| Pretend to be + noun/adjective | Act as if someone or something else, or have a quality | He pretended to be a doctor. |
+| Pretend that + clause | Present an imagined situation or belief | Let's pretend that we are astronauts. |
 
 ---
 
-## Test Yourself
+# Compare the Three Patterns
+
+## 1. Pretend to + Verb
+
+✅ He pretended to read the book.
+
+**Meaning:** He was not really reading.
+
+---
+
+## 2. Pretend to Be + Noun
+
+✅ He pretended to be a teacher.
+
+**Meaning:** He was not actually a teacher.
+
+---
+
+## 3. Pretend to Be + Adjective
+
+✅ He pretended to be sick.
+
+**Meaning:** He was not really sick.
+
+---
+
+## 4. Pretend That + Clause
+
+✅ He pretended that he knew the answer.
+
+**Meaning:** He acted as if he knew it.
+
+---
+
+# Important Note
+
+Many sentences can be expressed in both ways:
+
+✅ She pretended to be sick.
+
+✅ She pretended that she was sick.
+
+✅ He pretended to know the answer.
+
+✅ He pretended that he knew the answer.
+
+The **"pretend to"** version is usually more concise and more common in everyday English.
+
+The **"pretend that"** version places more focus on the whole situation or state.
+
+---
+
+# Quick Memory Trick
+
+## Action
+
+✅ pretend to sleep
+
+✅ pretend to laugh
+
+✅ pretend to cry
+
+✅ pretend to work
+
+**Pattern:** *pretend to + verb*
+
+---
+
+## Identity or Condition
+
+✅ pretend to be a pilot
+
+✅ pretend to be rich
+
+✅ pretend to be angry
+
+✅ pretend to be a superhero
+
+**Pattern:** *pretend to be + noun/adjective*
+
+---
+
+## Whole Situation or Idea
+
+✅ pretend that you are the manager
+
+✅ pretend that nothing happened
+
+✅ pretend that we're on a beach
+
+✅ pretend that today is your birthday
+
+**Pattern:** *pretend that + clause*
+
+---
+
+# Test Yourself
 
 Which sentences are correct?
 
@@ -192,10 +319,12 @@ Which sentences are correct?
 4. ✅ She pretended that she was busy.
 5. ❌ He pretended to asleep.
 6. ❌ Pretend to you are a teacher.
+7. ✅ Pretend that you are a teacher.
+8. ✅ Pretend to be a teacher.
 
 ---
 
-## Formula to Remember
+# Formula to Remember
 
 > **Pretend to + Verb**
 
@@ -203,57 +332,10 @@ Which sentences are correct?
 
 > **Pretend that + Subject + Verb**
 
-### Golden Rule
+## Golden Rule
 
-- **Pretend to** → focus on the action or role.
-- **Pretend that** → focus on the imagined situation or fact.
+- **Pretend to + verb** → focus on an action.
+- **Pretend to be + noun/adjective** → focus on a role, identity, or condition.
+- **Pretend that + clause** → focus on a complete imagined situation, fact, or belief.
 
-The three patterns use "pretend" differently.
-
-Pattern	Meaning	ExamplePretend to + Verb	Act as if you are doing an action	She pretended to sleep when her mother entered the room.
-Pretend to be + Noun/Adjective	Act as if you are a person, thing, or have a quality	He pretended to be a doctor.
-She pretended to be happy.
-Pretend that + Subject + Verb	State the whole imagined situation or belief	Let's pretend that we are astronauts.
-Compare
-
-✅ Pretend to + Verb
-
-He pretended to read the book.
-He was not really reading.
-
-✅ Pretend to be + Noun
-
-He pretended to be a teacher.
-He was not actually a teacher.
-
-✅ Pretend to be + Adjective
-
-He pretended to be sick.
-He was not really sick.
-
-✅ Pretend that + Subject + Verb
-
-He pretended that he knew the answer.
-He acted as if he knew it.
-Quick Rule
-
-Action → pretend to + verb
-
-pretend to sleep, pretend to laugh, pretend to cry
-
-Identity/Condition → pretend to be + noun/adjective
-
-pretend to be a pilot, pretend to be rich, pretend to be angry
-
-Whole situation/idea → pretend that + clause
-
-pretend that you are the manager
-pretend that nothing happened
-Similar meanings
-
-These sentences are very close:
-
-She pretended to be sick.
-She pretended that she was sick.
-
-The first is more common and concise. The second emphasizes the entire situation ("she was sick").
+The three patterns often overlap in meaning, but **pretend to** is usually more concise, while **pretend that** highlights the whole situation.
