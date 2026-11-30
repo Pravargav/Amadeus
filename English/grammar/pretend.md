@@ -397,3 +397,53 @@ Which sentences are correct?
 
 - **Pretend to** → focus on the action or role.
 - **Pretend that** → focus on the imagined situation or fact.
+
+The three patterns use "pretend" differently.
+
+Pattern	Meaning	ExamplePretend to + Verb	Act as if you are doing an action	She pretended to sleep when her mother entered the room.
+Pretend to be + Noun/Adjective	Act as if you are a person, thing, or have a quality	He pretended to be a doctor.
+She pretended to be happy.
+Pretend that + Subject + Verb	State the whole imagined situation or belief	Let's pretend that we are astronauts.
+Compare
+
+✅ Pretend to + Verb
+
+He pretended to read the book.
+He was not really reading.
+
+✅ Pretend to be + Noun
+
+He pretended to be a teacher.
+He was not actually a teacher.
+
+✅ Pretend to be + Adjective
+
+He pretended to be sick.
+He was not really sick.
+
+✅ Pretend that + Subject + Verb
+
+He pretended that he knew the answer.
+He acted as if he knew it.
+Quick Rule
+
+Action → pretend to + verb
+
+pretend to sleep, pretend to laugh, pretend to cry
+
+Identity/Condition → pretend to be + noun/adjective
+
+pretend to be a pilot, pretend to be rich, pretend to be angry
+
+Whole situation/idea → pretend that + clause
+
+pretend that you are the manager
+pretend that nothing happened
+Similar meanings
+
+These sentences are very close:
+
+She pretended to be sick.
+She pretended that she was sick.
+
+The first is more common and concise. The second emphasizes the entire situation ("she was sick").
