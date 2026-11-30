@@ -1,57 +1,72 @@
-trade for vs trade with
+## trade for vs trade with
 
 They have different meanings.
 
-1. trade A for B
+## 1. trade A for B
 
 = give up A and get B in exchange
 
-Your sentence:
+**Your sentence:**
 
-He is trading his job for a life of enjoyment. ✅
+> He is trading his job for a life of enjoyment. ✅
 
-Meaning:
+**Meaning:**
 
-He is giving up his job.
-In return, he gets a life of enjoyment.
+- He is giving up his job.
+- In return, he gets a life of enjoyment.
 
-More examples:
+**More examples:**
 
-She traded her car for a motorcycle.
-He traded city life for country life.
-They traded stability for freedom.
+- She traded her car for a motorcycle.
+- He traded city life for country life.
+- They traded stability for freedom.
 
-Pattern:
+**Pattern:**
 
+```text
 trade something for something else
+```
 
-2. trade with someone
+---
+
+## 2. trade with someone
 
 = do business or exchange goods/services with a person, company, or country
 
-Examples:
+**Examples:**
 
-India trades with Singapore.
-The company trades with several European partners.
-We have been trading with them for years.
+- India trades with Singapore.
+- The company trades with several European partners.
+- We have been trading with them for years.
 
-Pattern:
+**Pattern:**
 
+```text
 trade with a person/company/country
+```
 
-Compare
+---
 
-He traded his job for a life of enjoyment. ✅
+## Compare
 
-He gave up one thing and got another.
+✅ **He traded his job for a life of enjoyment.**
 
-He trades with his employer. ✅
+- He gave up one thing and got another.
 
-He does business or exchanges something with his employer.
+✅ **He trades with his employer.**
 
-Notice that for focuses on what is exchanged, while with focuses on who the exchange is with.
+- He does business or exchanges something with his employer.
 
-A useful memory trick:
+---
 
-for = in exchange for what?
-with = with whom? ✅
+### Key Difference
+
+- **for** focuses on **what is exchanged**
+- **with** focuses on **who the exchange is with**
+
+---
+
+## Memory Trick
+
+- **for** = *In exchange for what?*
+- **with** = *With whom?* ✅
