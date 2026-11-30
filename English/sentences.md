@@ -32,18 +32,6 @@
 
 -> She drove through the market. (inside the market area i.e. through means go inside and come out.)
 
--> Did he go to the office?
-
--> Is he returned?❌
-
--> He is returned.❌
-
--> Has he returned? (Present perfect)
-
--> Does he return? (Simple present)
-
--> Did he return? (Simple past)
-
 -> He asked why I had logged in to the client system.
 
 -> He asked why I logged in to the client system.❌
