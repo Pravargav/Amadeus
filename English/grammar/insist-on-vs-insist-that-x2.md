@@ -1,4 +1,4 @@
-Use insisted on when talking about an
+-> Use insisted on when talking about an
 
 action or thing someone strongly 
 
@@ -22,7 +22,7 @@ My friend insisted on driving.
 
 ---
 
-Use insisted that when giving a 
+-> Use insisted that when giving a 
 
 statement, opinion, or demand.
 
