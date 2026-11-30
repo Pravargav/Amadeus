@@ -1,11 +1,4 @@
-# Pretend To vs. Pretend That
 
-## A Simple Rule
-
-- **Pretend to + verb** → used when pretending to do an action or to be something.
-- **Pretend that + clause** → used when pretending a situation, fact, or idea is true.
-
----
 
 ## Basic Patterns
 
