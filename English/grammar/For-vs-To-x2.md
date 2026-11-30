@@ -60,23 +60,250 @@ Notice both sentences are correct, but the meaning is different.
 
 Here both are possible, but the grammar changes.
 
-## Easy Rule
+---
 
-- **to** → movement, recipient, purpose + verb
-- **for** → benefit, reason, intended use, duration + noun/gerund
+# Common Misconceptions and Mistakes
 
-### Examples
+## 1. ❌ "I explained for him"
 
-- Send it **to** me.
-- This letter is **for** me.
-- I went **to** study.
-- I studied **for** the exam.
-- We traveled **to** Singapore.
-- We stayed in Singapore **for** a week.
+Many learners use **for** after *explain*.
 
-## Summary
+**Wrong:**
+- I explained for him.
 
-- **To** generally shows **direction, destination, recipient, or purpose with a verb**.
-- **For** generally shows **benefit, reason, intended use, or duration**.
-- They are **not usually interchangeable**.
-- In some situations, both can be used, but the **meaning or grammar changes**.
+**Correct:**
+- I explained **to** him.
+- I explained the issue **to** the manager.
+
+### Rule
+Use **to** with communication verbs:
+
+- explain **to**
+- say **to**
+- speak **to**
+- talk **to**
+- write **to**
+
+✅ I spoke **to** her.  
+❌ I spoke **for** her.
+
+---
+
+## 2. ❌ "I sent for him an email"
+
+**Wrong:**
+- I sent for him an email.
+
+**Correct:**
+- I sent an email **to** him.
+
+### Rule
+Use **to** when someone receives something.
+
+- send **to**
+- give **to**
+- offer **to**
+- hand **to**
+
+✅ Send it **to** me.  
+❌ Send it **for** me.
+
+---
+
+## 3. ❌ "I bought this to you"
+
+**Wrong:**
+- I bought this to you.
+
+**Correct:**
+- I bought this **for** you.
+
+### Rule
+Use **for** when someone benefits from something.
+
+✅ I bought a cake **for** my friend.  
+✅ I did it **for** my family.
+
+---
+
+## 4. Confusing Purpose: "To + Verb" vs "For + Noun"
+
+### Situation: Purpose
+
+✅ I went to the store **to buy** milk.  
+✅ I went to the store **for milk**.
+
+Both are correct but different patterns.
+
+| Pattern | Example |
+|----------|----------|
+| To + Verb | I went there **to buy** milk. |
+| For + Noun | I went there **for** milk. |
+
+### Easy Memory
+
+- **to + action**
+- **for + thing**
+
+---
+
+## 5. ❌ "I am waiting to you"
+
+**Wrong:**
+- I am waiting to you.
+
+**Correct:**
+- I am waiting **for** you.
+
+### Rule
+
+Some verbs naturally take **for**:
+
+- wait for
+- look for
+- pay for
+- apply for
+- ask for
+
+✅ I'm waiting **for** the bus.  
+✅ She applied **for** the job.
+
+---
+
+## 6. ❌ "This gift is to you"
+
+Possible in some special contexts, but usually not natural.
+
+**Natural:**
+
+✅ This gift is **for** you.
+
+### Rule
+
+When something is intended for someone, use **for**.
+
+- This seat is **for** guests.
+- This message is **for** you.
+- This package is **for** John.
+
+---
+
+## 7. Confusing Duration
+
+### Use **for** with periods of time
+
+✅ I studied **for** two hours.  
+✅ We stayed there **for** a week.
+
+❌ I studied **to** two hours.
+
+### Rule
+
+**For** expresses duration.
+
+---
+
+## 8. Confusing Destination and Purpose
+
+Consider this sentence:
+
+✅ I went **to** Bangalore **for** training.
+
+Many learners mix these.
+
+- **to Bangalore** → destination
+- **for training** → purpose
+
+Another example:
+
+✅ I traveled **to** Singapore **for** work.
+
+---
+
+## 9. "Used To" vs "Used For"
+
+These are completely different.
+
+### Used To + Verb
+
+✅ I use a knife **to cut** vegetables.
+
+### Used For + Noun/Gerund
+
+✅ A knife is used **for cutting** vegetables.
+
+Both express purpose but the grammar differs.
+
+---
+
+## Quick Memory Tricks
+
+### TO
+
+Think:
+
+**Direction → Recipient → Action**
+
+Examples:
+
+- Go **to** school.
+- Give it **to** me.
+- Come here **to** study.
+
+### FOR
+
+Think:
+
+**Benefit → Reason → Duration**
+
+Examples:
+
+- This is **for** you.
+- I came **for** a meeting.
+- I stayed **for** three days.
+
+---
+
+# Most Common Workplace Examples
+
+| Correct | Why |
+|-----------|--------|
+| Please send the report **to** me. | Recipient |
+| This report is **for** management. | Intended audience |
+| I joined the call **to** discuss the issue. | Action/Purpose |
+| I joined the call **for** the discussion. | Purpose (noun) |
+| We traveled **to** the client site. | Destination |
+| We traveled **for** the client meeting. | Reason |
+| Thanks **for** your help. | Benefit/Reason |
+| I spoke **to** the customer. | Communication recipient |
+
+---
+
+# Golden Rule
+
+When in doubt, remember:
+
+### Use **TO** when answering:
+- Where?
+- To whom?
+- For what action?
+
+Examples:
+- Go **to** the office.
+- Send it **to** John.
+- Come **to** learn.
+
+### Use **FOR** when answering:
+- Why?
+- For whom?
+- How long?
+
+Examples:
+- Working **for** Microsoft.
+- A gift **for** John.
+- Stayed **for** three days.
+
+## One-Line Summary
+
+> **TO = direction, recipient, action (verb).**  
+> **FOR = benefit, reason, purpose, duration (noun).**
