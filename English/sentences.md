@@ -1,10 +1,8 @@
-
-
--> The tyres sank into the ground under the truck's weight.
-
 -> Are you alright? 
 
 -> Are you feeling better now? 
+
+-> The tyres sank into the ground under the truck's weight.
 
 -> Different times of the day affect our mood and energy levels.
 
@@ -18,7 +16,7 @@
 
 -> Leaving the task unfinished, how can he go home?
 
--> I am applying to stay prepared and proactive, not because I want to switch immediately.
+-> I am applying to stay prepared and proactive.
 
 -> He ran fast to catch the train. 
 
@@ -34,13 +32,7 @@
 
 -> She drove through the market. (inside the market area i.e. through means go inside and come out.)
 
--> I missed checking this week’s shift details earlier.
-
--> tickets haven’t been updated yet.(passive form of present perfect tense)
-
 -> Did he go to the office?
-
--> I forgot to mention earlier.
 
 -> Is he returned?❌
 
@@ -60,11 +52,11 @@
 
 -> He is moving all over the place.
 
--> Are you done with bathing? (sounds a bit unnatural) ❌
+-> Are you done with bathing? ❌
 
 -> Are you done bathing?
 
--> Have you finished bathing? (more natural)
+-> Have you finished bathing? 
 
 -> Are you done with your bath?
 
@@ -177,7 +169,5 @@ I work on weekends too.(less formal but short)
 
 -> They are passing by this street.
 
--> The stitches have come open.  
-
--> The stitches have loosened or opened up.(You do not need to use "were opened" or simply "opened"; "have opened" is also grammatically correct.)
+-> The stitches have loosened or opened up or come open.(You should'nt use "were opened" ,"opened", "have opened" )
 
