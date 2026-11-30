@@ -8,7 +8,6 @@
 | At a higher speed | This machine operates at a higher speed. |
 | In less time | I can finish this in less time than before. |
 | More efficiently | He processes data more efficiently than me. |
-| Swiftly | The new system responds more swiftly. |
 | At a faster pace | She works at a faster pace than I do. |
 | Earlier | I finished the task earlier than expected. |
 | Sooner | We reached the destination sooner than expected. |
@@ -50,7 +49,6 @@ Useful patterns for professional and everyday conversations.
 | Accelerate | Become faster | We need to accelerate the development process. |
 | Decelerate | Become slower | The vehicle began to decelerate. |
 | Expedite | Make a process happen sooner | Could you expedite the approval process? |
-| Hasten | Make something happen faster | We should hasten the implementation. |
 | Outpace | Progress faster than someone or something | Our competitors are outpacing us. |
 | Lag behind | Progress more slowly than others | Our team is lagging behind. |
 | Streamline | Make a process simpler and more efficient | We need to streamline the workflow. |
