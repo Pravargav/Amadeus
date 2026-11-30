@@ -57,16 +57,4 @@ trade with a person/company/country
 
 - He does business or exchanges something with his employer.
 
----
 
-### Key Difference
-
-- **for** focuses on **what is exchanged**
-- **with** focuses on **who the exchange is with**
-
----
-
-## Memory Trick
-
-- **for** = *In exchange for what?*
-- **with** = *With whom?* ✅
