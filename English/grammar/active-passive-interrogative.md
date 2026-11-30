@@ -147,7 +147,7 @@ Has/Have/Had + V3
 ### Modal Verbs
 
 ```
-Modal + V1
-→ Modal + be + V3
+Modal(can/wil/should/must..etc) + V1
+→ Modal(can/wil/should/must..etc) + be + V3
 ```
 
