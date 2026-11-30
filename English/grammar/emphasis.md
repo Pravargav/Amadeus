@@ -12,11 +12,13 @@
 
 ---
 
-***Emphasise person***
+***Emphasise person/object***
 
 -> The manager himself approved it.
 
 -> They themselves admitted the mistake.
+
+-> The door closed by itself/ The machine stopped by itself.(To show something happens automatically without any human intervention.)
 
 ---
 
@@ -50,11 +52,15 @@
 
 ***Emphasis using alone***
 
+-> The journey alone feels good.
+
 -> This reason alone is enough
 
 -> The mistake alone caused the problem
 
 -> The book alone can teach you the basics
+
+-> There are 200 students in my class alone(only in my class).
 
 ---
 
@@ -138,38 +144,44 @@
 
 -> The file size will certainly be larger than 1 GB.
 
----
-
--> The door closed by itself/ The machine stopped by itself.
-
-(To show something happens automatically without any human intervention.)
 
 ---
 
--> There are 200 students in my class alone(only in my class).
+***Emphasis using only***
 
 -> I only helped him.(I did nothing more than help him.)
 
 -> I helped only him.(I didn’t help anyone else.)
-
--> She is my sister only.❌
-
--> She is my own sister.
-
--> The journey alone feels good.
-
--> The home is quite peaceful.
-
--> What I need is rest.
-
--> What matters to him is honesty.
-
--> quite good.(fairly good (medium strength)).
-
--> quite impossible.(completely impossible (strong)).
 
 -> I only solved the problem.
 
 a-(I didn’t do anything more than solve the problem.)
 
 b-(I was the person who solved it.❌)
+
+-> She is my sister only.❌
+
+-> She is my own sister.
+
+---
+
+***Emphasis using quite***
+
+-> The home is quite peaceful.
+
+-> quite good.(fairly good (medium strength)).
+
+-> quite impossible.(completely impossible (strong)).
+
+---
+
+***Emphasis using what***
+
+-> What I need is rest.
+
+-> What matters to him is honesty.
+
+---
+
+
+
