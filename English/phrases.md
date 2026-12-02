@@ -145,4 +145,6 @@ get anxious(instead of getting tension or tensed as 'tensed' is not even present
 
 on a whole(overall)
 
+x km away 
+
 non-deterministic(Artificial Intelligence)
