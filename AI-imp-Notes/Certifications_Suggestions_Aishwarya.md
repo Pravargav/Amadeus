@@ -1,9 +1,5 @@
 -> Learning Certificates:
 
-> andrew ng
-
-> google aiml crash course skillboost
-
 > huggingface course
 
 > langchain academy and langgraph certifications
@@ -17,8 +13,6 @@
 > pinecone's vector database ceritfications.
 
 -> Platform certifications:
-
-> google cloud/aws/ microsoft azure
 
 > databricks
 
