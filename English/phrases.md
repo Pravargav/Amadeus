@@ -148,3 +148,5 @@ on a whole(overall)
 x km away 
 
 non-deterministic(Artificial Intelligence)
+
+experiencing pain(instead of feeling pain)
