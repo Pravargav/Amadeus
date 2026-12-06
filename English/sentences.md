@@ -2,6 +2,10 @@
 
 -> Which company's building is this?
 
+-> The destination is 10 km away from here
+
+-> AI is non-deterministic in nature
+
 -> Did he go to the office?
 
 -> Are you feeling better now? 
