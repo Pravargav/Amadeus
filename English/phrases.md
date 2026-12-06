@@ -140,13 +140,8 @@ go to bed
 
 get stressed/stress out(instead of getting tension or tensed)
 
-get anxious(instead of getting tension or tensed as 'tensed' is not even present in english vocabulary)
-
+get anxious(instead of getting tension or tensed)
 
 on a whole(overall)
-
-x km away 
-
-non-deterministic(Artificial Intelligence)
 
 experiencing pain(instead of feeling pain)
