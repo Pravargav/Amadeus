@@ -240,24 +240,6 @@ Useful for role-play, imagination, and hypothetical situations.
 
 ---
 
-# Important Note
-
-Many sentences can be expressed in both ways:
-
-✅ She pretended to be sick.
-
-✅ She pretended that she was sick.
-
-✅ He pretended to know the answer.
-
-✅ He pretended that he knew the answer.
-
-The **"pretend to"** version is usually more concise and more common in everyday English.
-
-The **"pretend that"** version places more focus on the whole situation or state.
-
----
-
 # Quick Memory Trick
 
 ## Action
@@ -302,21 +284,6 @@ The **"pretend that"** version places more focus on the whole situation or state
 
 ---
 
-# Test Yourself
-
-Which sentences are correct?
-
-1. ✅ He pretended to sleep.
-2. ✅ He pretended that he was asleep.
-3. ✅ She pretended to be busy.
-4. ✅ She pretended that she was busy.
-5. ❌ He pretended to asleep.
-6. ❌ Pretend to you are a teacher.
-7. ✅ Pretend that you are a teacher.
-8. ✅ Pretend to be a teacher.
-
----
-
 # Formula to Remember
 
 > **Pretend to + Verb**
@@ -331,4 +298,3 @@ Which sentences are correct?
 - **Pretend to be + noun/adjective** → focus on a role, identity, or condition.
 - **Pretend that + clause** → focus on a complete imagined situation, fact, or belief.
 
-The three patterns often overlap in meaning, but **pretend to** is usually more concise, while **pretend that** highlights the whole situation.
