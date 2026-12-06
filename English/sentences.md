@@ -155,4 +155,8 @@ I work on weekends too.(less formal but short)
 
 -> They settled the case out of court, but I would rather have seen it go to trial.
 
+-> Hey, what made you call?
+
+-> So, what brings you here?
+
 
