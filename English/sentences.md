@@ -50,7 +50,7 @@
 
 -> Whom is he calling?
 
--> I have been getting the same issue every time/whenver I try to log in for a week.
+-> I have been getting the same issue every time/whenever I try to log in for a week.
 
 -> What is scheduled time for the meeting?( Here scheduled is adjective not verb)
 
@@ -62,7 +62,7 @@
 
 -> Devoid of my company.( means in presence/absence)
 
--> I’m going upstairs to hang the washed clothes/laundry.
+-> I’m going upstairs to hang the washed clothes.
 
 -> Are you the only person who came to the office?
 
@@ -147,13 +147,11 @@ I work on weekends too.(less formal but short)
 
 -> They are passing by this street.
 
+-> The destination is 10 km away from here
+
 -> She walked past the hospital.(You do NOT enter. You do NOT stop. You just go beyond it.)
 
 -> She drove through the market. (inside the market area i.e. through means go inside and come out.)
-
--> The destination is 10 km away from here
-
--> AI is non-deterministic in nature
 
 -> We ordered pizza, but we should have chosen pasta instead.
 
