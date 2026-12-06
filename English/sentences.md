@@ -145,8 +145,6 @@ I work on weekends too.(less formal but short)
 
 -> The balloon is above the building
 
--> They are passing by this street.
-
 -> The destination is 10 km away from here
 
 -> She walked past the hospital.(You do NOT enter. You do NOT stop. You just go beyond it.)
