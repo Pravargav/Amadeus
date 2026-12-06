@@ -1,3 +1,5 @@
+all over(ooru motham or building motham)
+
 cover up(tappulu kappipuchukotam)
 
 cover up(conceal)
