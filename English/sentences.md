@@ -1,3 +1,17 @@
+-> He jumped off the table.(Movement from a surface - top → down)
+
+-> She fell off the bike.(Movement from a surface - top → down)
+
+-> The plane flew over the building
+
+-> The balloon is above the building
+
+-> The destination is 10 km away from here
+
+-> She walked past the hospital.(You do NOT enter. You do NOT stop. You just go beyond it.)
+
+-> She drove through the market. (inside the market area i.e. through means go inside and come out.)
+
 -> Are you alright? 
 
 -> Are you feeling better now? 
@@ -40,9 +54,9 @@
 
 -> Are you done with your bath?
 
--> How long have you been in a relationship?(past perfect continuos-even though no -ing form)
+-> How long have you been in a relationship?
 
--> How long have you been married?(past perfect continuos-even though no -ing form)
+-> How long have you been married?
 
 -> Rakesh has'nt logged in yet.
 
@@ -136,20 +150,6 @@ I work on weekends too.(less formal but short)
 -> Three PCs have failed. ✅
 
 -> He ran fast to catch the train. 
-
--> He jumped off the table.(Movement from a surface - top → down)
-
--> She fell off the bike.(Movement from a surface - top → down)
-
--> The plane flew over the building
-
--> The balloon is above the building
-
--> The destination is 10 km away from here
-
--> She walked past the hospital.(You do NOT enter. You do NOT stop. You just go beyond it.)
-
--> She drove through the market. (inside the market area i.e. through means go inside and come out.)
 
 -> We ordered pizza, but we should have chosen pasta instead.
 
