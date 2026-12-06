@@ -330,6 +330,8 @@ definitely
 
 directs
 
+deterministic(antonym of non-deterministic)
+
 devoid
 
 disappoint
