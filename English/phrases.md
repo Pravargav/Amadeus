@@ -145,3 +145,9 @@ get anxious(instead of getting tension or tensed)
 on a whole(overall)
 
 experiencing pain(instead of feeling pain)
+
+have loosened(stitches)
+
+have opened up(stitches)
+
+have come open(stitches)
