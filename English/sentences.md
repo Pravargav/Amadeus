@@ -2,11 +2,11 @@
 
 -> Are you feeling better now? 
 
+-> Have you had/eaten breakfast?
+
+-> Did you have/eat breakfast?
+
 -> Which company's building is this?
-
--> The destination is 10 km away from here
-
--> AI is non-deterministic in nature
 
 -> Did he go to the office?
 
@@ -16,7 +16,7 @@
 
 -> I should live up to the trust placed in me.
 
--> I owe it to them to deliver on the trust they have put in me.
+-> I owe it to them.
 
 -> Listening to the news is over for today.(passive voice)
 
@@ -26,27 +26,11 @@
 
 -> I am applying to stay prepared and proactive.
 
--> He ran fast to catch the train. 
-
--> He jumped off the table.(Movement from a surface - top → down)
-
--> She fell off the bike.(Movement from a surface - top → down)
-
--> The plane flew over the building
-
--> The balloon is above the building
-
--> She walked past the hospital.(You do NOT enter. You do NOT stop. You just go beyond it.)
-
--> She drove through the market. (inside the market area i.e. through means go inside and come out.)
-
 -> He asked why I had logged in to the client system.
 
 -> He asked why I logged in to the client system.❌
 
 -> Put/Spoon some curry onto the plate.
-
--> He is moving all over the place.
 
 -> Are you done with bathing? ❌
 
@@ -108,21 +92,13 @@
 
 -> He keeps laying the blame on others.
 
--> Have you had/eaten breakfast?
-
--> Did you have/eat breakfast?
-
 -> Generally, how many errors are we supposed to get in a day?
 
 -> I skidded across the ground and scraped my skin. The outer layer peeled off, leaving a raw wound.
 
--> I stopped at the very first step/right at the beginning.
-
 -> She adjusted the blanket to set it right on the bed.
 
 -> I increased one unit of of speed.
-
--> I left my keys right here on the table.
 
 -> Submit the assignment by 5 PM. (You can submit at 3 PM, 4 PM, or 5 PM — but not after 5.)
 
@@ -157,13 +133,30 @@ I work on weekends too.(less formal but short)
 
 -> I will throw the stone into the bucket. (If you're tossing it into the bucket.)
 
+-> Three PCs have failed. ✅
+
+-> He ran fast to catch the train. 
+
+-> He jumped off the table.(Movement from a surface - top → down)
+
+-> She fell off the bike.(Movement from a surface - top → down)
+
+-> The plane flew over the building
+
+-> The balloon is above the building
+
+-> They are passing by this street.
+
+-> She walked past the hospital.(You do NOT enter. You do NOT stop. You just go beyond it.)
+
+-> She drove through the market. (inside the market area i.e. through means go inside and come out.)
+
+-> The destination is 10 km away from here
+
+-> AI is non-deterministic in nature
+
 -> We ordered pizza, but we should have chosen pasta instead.
 
 -> They settled the case out of court, but I would rather have seen it go to trial.
 
--> Three PCs have failed. ✅
-
--> They are passing by this street.
-
--> The stitches have loosened or opened up or come open.(You should'nt use "were opened" ,"opened", "have opened" )
 
