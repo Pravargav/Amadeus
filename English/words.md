@@ -2,6 +2,8 @@ although
 
 ancestors 
 
+assymetry 
+
 addressing 
 
 apart(adeeekakaundaa)
@@ -1079,6 +1081,8 @@ sustain
 shore
 
 shame
+
+symmetry 
 
 sewer
 
