@@ -858,6 +858,10 @@ pointing
  
 pass
 
+porous 
+
+pores
+
 presence
 
 put
