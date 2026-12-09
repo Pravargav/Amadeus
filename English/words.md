@@ -792,6 +792,8 @@ observing
 
 occur
 
+ordinary 
+
 overwhelming
 
 observe 
@@ -1197,6 +1199,8 @@ virtue
 vintage
 
 vicinity
+
+voluntarily 
 
 versatile
 
