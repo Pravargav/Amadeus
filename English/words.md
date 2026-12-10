@@ -790,6 +790,8 @@ obtain
 
 observing 
 
+occupation 
+
 occur
 
 ordinary 
