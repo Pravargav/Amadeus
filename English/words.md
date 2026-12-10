@@ -790,7 +790,7 @@ obtain
 
 observing 
 
-occupation 
+occupation(udyogam)
 
 occur
 
