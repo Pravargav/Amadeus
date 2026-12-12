@@ -1,0 +1,1 @@
+-> Dynamic Agent means wrapping the model/llm in such a way that we can change the model/llm from openai to gemini or gemini to claude during run time.
