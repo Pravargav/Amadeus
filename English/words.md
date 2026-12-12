@@ -606,6 +606,8 @@ imitating
 
 instantly 
 
+identical(similar)
+
 indicator 
 
 improbable 
