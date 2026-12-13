@@ -153,3 +153,5 @@ have loosened(stitches)
 have opened up(stitches)
 
 have come open(stitches)
+
+extend boundaries/limits
