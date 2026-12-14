@@ -1,3 +1,7 @@
+sense of happiness 
+
+sense of confidence 
+
 all over(ooru motham or building motham)
 
 cover up(tappulu kappipuchukotam)
