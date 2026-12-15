@@ -364,6 +364,8 @@ degrading
 
 dignity 
 
+differ(vary)
+
 defeat
 
 duration 
@@ -1198,7 +1200,9 @@ vintage
 
 violated
 
-vast 
+vast
+
+vary(differ)
 
 various
 
