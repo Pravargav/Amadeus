@@ -340,6 +340,8 @@ disappoint
 
 deity
 
+downgrade 
+
 distant 
 
 detachment
