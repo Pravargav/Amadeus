@@ -1030,6 +1030,8 @@ shower
 
 survey 
 
+simulta
+
 squeeze 
 
 supporting 
@@ -1037,6 +1039,8 @@ supporting
 schemes
 
 stats
+
+simultaneously 
 
 sections(pages Lopala headings)
 
