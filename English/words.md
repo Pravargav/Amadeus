@@ -665,6 +665,8 @@ justify(samardinchukotam)
 junction 
 
 knocking
+
+kind(type)
  
 linked
 
