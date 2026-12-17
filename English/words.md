@@ -142,11 +142,15 @@ bear
 
 bore
 
+bind
+
 bolt(gollem)
 
 born
 
 bluff
+
+bound
 
 bragging(boasting)
  
