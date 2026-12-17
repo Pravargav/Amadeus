@@ -12,3 +12,6 @@ all values should be 0
 -> step 3 - change the date '202506' and find all and replace all with 3 months ago from current month ex: '202609'
 
 attach the last row of billing screenshot and last low of exception screenshot.
+
+-> step 4 - change the date '202507' and find all and replace all with 3 months ago from current month ex: '202609'
+
