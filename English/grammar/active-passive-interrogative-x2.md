@@ -117,37 +117,4 @@ Modal Verb + Object + be + V3 + by + Subject?
 
 ---
 
-# Quick Summary
-
-### Simple Tenses
-
-```
-Do + V1      → Is/Are + V3
-Does + V1    → Is/Are + V3
-Did + V1     → Was/Were + V3
-```
-
-### Continuous Tenses
-
-```
-Is/Am/Are + V-ing
-→ Is/Am/Are + being + V3
-
-Was/Were + V-ing
-→ Was/Were + being + V3
-```
-
-### Perfect Tenses
-
-```
-Has/Have/Had + V3
-→ Has/Have/Had + been + V3
-```
-
-### Modal Verbs
-
-```
-Modal(can/wil/should/must..etc) + V1
-→ Modal(can/wil/should/must..etc) + be + V3
-```
 
