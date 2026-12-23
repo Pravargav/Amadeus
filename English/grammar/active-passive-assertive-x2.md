@@ -21,7 +21,7 @@ Active object → Passive subject + BE form + V3
 | Simple Past (V2)        | was/were + V3                 |
 
 
-#### ACTIVE → PASSIVE ####
+### ACTIVE → PASSIVE 
 
 ASSERTIVE SENTENCE FORMULAS
 
