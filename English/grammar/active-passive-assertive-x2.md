@@ -1,4 +1,25 @@
 
+### Assertive Sentence Formulas – Present, Past and Future
+
+The main rule is:
+
+Active object → Passive subject + BE form + V3
+
+### 1\. Present Tense
+
+| Active tense               | Passive formula               |
+| -------------------------- | ----------------------------- |
+| Simple Present (V1/V5)     | is/am/are + V3                |
+| Present Continuous (V4)    | is/am/are + being + V3        |
+| Present Perfect (V3)       | has/have + been + V3          |
+| Present Perfect Continuous | Generally not used in passive |
+
+### 2\. Past Tense
+
+| Active tense            | Passive formula               |
+| ----------------------- | ----------------------------- |
+| Simple Past (V2)        | was/were + V3                 |
+
 
 #### ACTIVE → PASSIVE ####
 
@@ -48,26 +69,7 @@ b) Houses are being vacated by people.
 
 
 
-### Assertive Sentence Formulas – Present, Past and Future
 
-The main rule is:
-
-Active object → Passive subject + BE form + V3
-
-### 1\. Present Tense
-
-| Active tense               | Passive formula               |
-| -------------------------- | ----------------------------- |
-| Simple Present (V1/V5)     | is/am/are + V3                |
-| Present Continuous (V4)    | is/am/are + being + V3        |
-| Present Perfect (V3)       | has/have + been + V3          |
-| Present Perfect Continuous | Generally not used in passive |
-
-### 2\. Past Tense
-
-| Active tense            | Passive formula               |
-| ----------------------- | ----------------------------- |
-| Simple Past (V2)        | was/were + V3                 |
 | Past Continuous (V4)    | was/were + being + V3         |
 | Past Perfect (V3)       | had + been + V3               |
 | Past Perfect Continuous | Generally not used in passive |
