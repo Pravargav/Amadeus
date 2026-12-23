@@ -20,6 +20,24 @@ Active object → Passive subject + BE form + V3
 | ----------------------- | ----------------------------- |
 | Simple Past (V2)        | was/were + V3                 |
 
+| Past Continuous (V4)    | was/were + being + V3         |
+| Past Perfect (V3)       | had + been + V3               |
+| Past Perfect Continuous | Generally not used in passive |
+
+### 3\. Future Tense
+
+| Active tense              | Passive formula               |
+| ------------------------- | ----------------------------- |
+| Simple Future             | will + be + V3                |
+| Future Continuous         | Generally not used in passive |
+| Future Perfect            | will + have + been + V3       |
+| Future Perfect Continuous | Generally not used in passive |
+
+
+   
+    
+
+
 
 ### ACTIVE → PASSIVE 
 
@@ -69,20 +87,3 @@ b) Houses are being vacated by people.
 
 
 
-
-| Past Continuous (V4)    | was/were + being + V3         |
-| Past Perfect (V3)       | had + been + V3               |
-| Past Perfect Continuous | Generally not used in passive |
-
-### 3\. Future Tense
-
-| Active tense              | Passive formula               |
-| ------------------------- | ----------------------------- |
-| Simple Future             | will + be + V3                |
-| Future Continuous         | Generally not used in passive |
-| Future Perfect            | will + have + been + V3       |
-| Future Perfect Continuous | Generally not used in passive |
-
-
-   
-    
