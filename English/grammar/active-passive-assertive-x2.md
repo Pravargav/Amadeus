@@ -19,7 +19,6 @@ Active object → Passive subject + BE form + V3
 | Active tense            | Passive formula               |
 | ----------------------- | ----------------------------- |
 | Simple Past (V2)        | was/were + V3                 |
-
 | Past Continuous (V4)    | was/were + being + V3         |
 | Past Perfect (V3)       | had + been + V3               |
 | Past Perfect Continuous | Generally not used in passive |
