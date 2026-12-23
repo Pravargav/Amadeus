@@ -72,6 +72,9 @@ b) Houses are being vacated by people.
 
 
 
+*quick tip4* :
 
+
+=> Generally perfect Continuous tenses (i.e all three present, past, future) not converted to passive 
 
 
