@@ -193,27 +193,7 @@ WH-word + Modal + Object + be + V3 + by + Subject?
 
 ---
 
-## 6. Practice Exercises
-
-Convert the following active sentences into passive voice.
-
-1. Can you operate this machine?
-2. Should he submit the application?
-3. Will they organize the event?
-4. Must we complete this assignment?
-5. Why should she reject the proposal?
-
-### Answers
-
-1. Can this machine be operated by you?
-2. Should the application be submitted by him?
-3. Will the event be organized by them?
-4. Must this assignment be completed by us?
-5. Why should the proposal be rejected by her?
-
----
-
-## 7. Important Rules to Remember
+## 6.  Important Rules to Remember
 
 | Active Verb Form | Passive Verb Form |
 |---|---|
