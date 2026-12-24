@@ -344,6 +344,8 @@ disappoint
 
 deity
 
+disadvantage(drawback)
+
 downgrade 
 
 distant 
@@ -363,6 +365,8 @@ dusting
 devoid
 
 devoid
+
+drawback(disadvantage)
 
 despite
 
