@@ -5,13 +5,9 @@
 | --- | --- |
 | More rapidly | He completes tasks more rapidly than I do. |
 | More quickly | She learns more quickly than her colleagues. |
-| At a higher speed | This machine operates at a higher speed. |
-| In less time | I can finish this in less time than before. |
-| More efficiently | He processes data more efficiently than me. |
-| At a faster pace | She works at a faster pace than I do. |
 | Earlier | I finished the task earlier than expected. |
 | Sooner | We reached the destination sooner than expected. |
-| With greater speed | This application loads with greater speed. |
+
 
 ## 2\. Slower
 
