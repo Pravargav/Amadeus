@@ -110,4 +110,4 @@ Object + will have been + V3 + by + Subject
 
 * Will have been + V3 → The subject receives the action, which will be completed by a future point.
 
-Key takeaway: Both structures describe completed actions in the future. The main difference is the voice: active focuses on the doer, while passive focuses on the receiver of the action.
+
