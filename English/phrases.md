@@ -161,3 +161,5 @@ have come open(stitches)
 extend boundaries/limits
 
 mode of transport 
+
+may/might - lead/result/cause/happen/affect
