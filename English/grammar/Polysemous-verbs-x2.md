@@ -34,3 +34,11 @@ These are different meanings of the same verb.
 - The government failed its citizens.
 - His friends failed him when he needed help.
 
+Yes. "Born" is a polysemous word because it can have different meanings depending on the context.
+However, "will be born" has a specific grammatical meaning.
+1. Born – Different meanings
+Meaning Example
+Given birth to I was born in India.
+Having a natural talent She is a born singer.
+Having a particular quality from birth He is a born leader.
+Originating from an idea or situation The idea was born out of necessity.
