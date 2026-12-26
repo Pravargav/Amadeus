@@ -102,9 +102,9 @@
 
 -> The pooris and idlis are mostly cleared out/eaten up/served out by this hour.
 
--> Keep looking straight ahead while walking.
+-> Look straight ahead while walking.
 
--> He keeps laying the blame on others.
+-> He laying the blame on others.
 
 -> Generally, how many errors are we supposed to get in a day?
 
