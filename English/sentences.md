@@ -139,6 +139,8 @@ I work on weekends too.(less formal but short)
 
 -> He hasn’t been to the office for the last two months.
 
+-> He hasn't visited the office for last two months.( use 'visited' in place of 'been to')
+
 -> We should bowl above waist or shoulder height.
 
 -> Could you please hold my phone for a moment?
