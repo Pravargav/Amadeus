@@ -116,19 +116,6 @@
 
 -> Submit the assignment by 5 PM. (You can submit at 3 PM, 4 PM, or 5 PM — but not after 5.)
 
--> Also - usually comes before the main verb or after “be.”
-
--> Too - usually comes at the end of the sentence.
-
--> I also work on weekends.(formal but long)/
-I work on weekends too.(less formal but short)
-
--> Either -Usually for negative sentences we use either, not also or too.
-
--> I don’t know either.
-
-->  I don’t know too.❌
-
 -> How long(much time) will it take to finish the homework?
 
 -> I have crossed/reached my daily limit.
