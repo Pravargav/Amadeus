@@ -178,6 +178,8 @@ circumstances
 
 check
 
+clutter(unorganised-messy)
+
 convey
 
 conceal(cover up/hide)
@@ -225,6 +227,8 @@ compensating
 complementary 
 
 capacity 
+
+cluster(organised)
 
 checkout 
 
