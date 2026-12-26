@@ -145,9 +145,9 @@ I work on weekends too.(less formal but short)
 
 -> I’m sensitive to deodorants because they trigger my asthma.
 
--> I will throw the stone into the bucket. (If you're tossing it into the bucket.)
+-> Throw the stone into the bucket. (If you're tossing it into the bucket.)
 
--> Three PCs have failed. ✅
+-> The PCs have failed. 
 
 -> He ran fast to catch the train. 
 
