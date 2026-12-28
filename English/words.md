@@ -210,6 +210,8 @@ close(deggara)
 
 chronic
 
+categorise 
+
 circulate
 
 conceal(tappulu kappipuchukotam)
