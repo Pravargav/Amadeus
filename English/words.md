@@ -602,7 +602,9 @@ intervention
 
 intervene
 
-isolated 
+isolated
+
+interfere
 
 impulsively
 
@@ -611,6 +613,8 @@ impulse (the sudden urge)
 inconvenience 
 
 included 
+
+interrupt 
 
 involved
 
