@@ -634,7 +634,9 @@ identical(similar)
 
 indicator 
 
-improbable 
+improbable
+
+instantaneous 
 
 insist
 
@@ -797,6 +799,8 @@ opted
 overall(on a whole)
 
 overpass
+
+overcome
 
 overwhelming 
 
