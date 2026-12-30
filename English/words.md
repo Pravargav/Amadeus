@@ -4,6 +4,8 @@ ancestors
 
 assymetry 
 
+advancement 
+
 addressing 
 
 apart(adeeekakaundaa)
@@ -1161,6 +1163,10 @@ troublemaker
 trembling
 
 threaten 
+
+transition 
+
+transfer
 
 tendancy
 
