@@ -1,4 +1,4 @@
-# Polysemous Verbs: Fail & Bother
+# polysemous/polysemantic Verbs: Fail & Bother
 
 ## 1. Fail – Meanings in Various Contexts
 
