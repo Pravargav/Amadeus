@@ -274,29 +274,53 @@
 
 -> Nobody wants to lose dignity over a petty argument in public. (lose dignity)
 
-* It is a human tendency to put off difficult tasks until the last minute. (human tendency)
-* Walking barefoot on the cool floor felt refreshing after a long day. (barefoot)
-* My phone is about to run out of battery, so I need a charger soon. (run out of)
-* Doctors ruled out a fracture after looking at the X-ray. (ruled out)
-* In Telugu literature, every poem has its own poem and essence that shapes its meaning. (poem and essence)
-* Let's step back from the argument and look at the facts calmly. (step back)
-* Enter your desired location in the search box to see nearby listings. (desired location)
-* Select your desired item from the menu to view full details. (desired item)
-* There are various versions of the software available depending on your needs. (various versions)
-* Each witness gave a slightly different version of the story. (version of story)
-* You will see access denied if your account does not have permission for that folder. (access denied)
-* Although it was raining heavily, they still went out for their evening walk. (Although)
-* Try to go to bed before eleven so you feel rested tomorrow. (go to bed)
-* Try not to stress out over small deadlines—just take them one by one. (stress out)
-* Many people get anxious before speaking in front of a large crowd. (get anxious)
-* On a whole, the workshop went smoothly and participants liked the sessions. (on a whole)
-* Let the doctor know immediately if you start experiencing pain in your lower back. (experiencing pain)
-* The stitches on the hem have loosened after repeated wear. (have loosened)
-* A few stitches on the pocket have opened up and need mending. (have opened up)
-* The stitches along the side seam have come open. (have come open)
-* Research teams continue to extend the boundaries of battery storage technology. (extend boundaries)
-* Cycling is an affordable mode of transport for short daily commutes. (mode of transport)
-* Skipping meals may lead to low energy and trouble concentrating later in the day. (may lead)
-* Changing the schedule too suddenly might affect the rest of the team's plans. (might affect)
-* I believe we can finish the setup before noon if we stay focused. (I believe)
+-> It is a human tendency to put off difficult tasks until the last minute. (human tendency)
+
+-> Walking barefoot on the cool floor felt refreshing after a long day. (barefoot)
+
+-> My phone is about to run out of battery, so I need a charger soon. (run out of)
+
+-> Doctors ruled out a fracture after looking at the X-ray. (ruled out)
+
+-> In Telugu literature, every poem has its own poem and essence that shapes its meaning. (poem and essence)
+
+-> Let's step back from the argument and look at the facts calmly. (step back)
+
+-> Enter your desired location in the search box to see nearby listings. (desired location)
+
+-> Select your desired item from the menu to view full details. (desired item)
+
+-> There are various versions of the software available depending on your needs. (various versions)
+
+-> Each witness gave a slightly different version of the story. (version of story)
+
+-> You will see access denied if your account does not have permission for that folder. (access denied)
+
+-> Although it was raining heavily, they still went out for their evening walk. (Although)
+
+-> Try to go to bed before eleven so you feel rested tomorrow. (go to bed)
+
+-> Try not to stress out over small deadlines—just take them one by one. (stress out)
+
+-> Many people get anxious before speaking in front of a large crowd. (get anxious)
+
+-> On a whole, the workshop went smoothly and participants liked the sessions. (on a whole)
+
+-> Let the doctor know immediately if you start experiencing pain in your lower back. (experiencing pain)
+
+-> The stitches on the hem have loosened after repeated wear. (have loosened)
+
+-> A few stitches on the pocket have opened up and need mending. (have opened up)
+
+-> The stitches along the side seam have come open. (have come open)
+
+-> Research teams continue to extend the boundaries of battery storage technology. (extend boundaries)
+
+-> Cycling is an affordable mode of transport for short daily commutes. (mode of transport)
+
+-> Skipping meals may lead to low energy and trouble concentrating later in the day. (may lead)
+
+-> Changing the schedule too suddenly might affect the rest of the team's plans. (might affect)
+
+-> I believe we can finish the setup before noon if we stay focused. (I believe)
 
