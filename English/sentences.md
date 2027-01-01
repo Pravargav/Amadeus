@@ -42,6 +42,8 @@
 
 -> He asked why I had logged in to the client system.
 
+-> I believe we can finish the setup before noon if we stay focused. 
+
 -> He asked why I logged in to the client system.❌
 
 -> Put/Spoon some curry onto the plate.
@@ -238,13 +240,7 @@
 
 -> The company issued a statement denying the false claim circulating online. (false claim)
 
--> I have called them several times today, but no one answered. (several times)
-
--> Forgetting a small detail is not a big deal as long as we fix it now. (big deal)
-
 -> I cannot lend money this week because my savings are tied up. (lend money)
-
--> The intensity of the rain increased suddenly around noon. (intensity of rain)
 
 -> Grab a cloth and dust off the bookshelf before putting the books back. (dust off)
 
@@ -288,8 +284,6 @@
 
 -> Select your desired item from the menu to view full details. (desired item)
 
--> There are various versions of the software available depending on your needs. (various versions)
-
 -> Each witness gave a slightly different version of the story. (version of story)
 
 -> You will see access denied if your account does not have permission for that folder. (access denied)
@@ -318,5 +312,5 @@
 
 -> Changing the schedule too suddenly might affect the rest of the team's plans. (might affect)
 
--> I believe we can finish the setup before noon if we stay focused. 
+
 
