@@ -209,8 +209,6 @@
 -> Look at the status bar at the bottom of the screen to see if you are online. (status bar)
 
 -> The progress bar shows that the file upload is almost complete. (progress bar)
-
--> We have not seen such a level of scarcity of clean water in this area for years. (such level of scarcity)
   
 -> Clear communication played a major role in solving the dispute. (played role)
 
@@ -226,9 +224,7 @@
 
 -> Please state the reason for the delay in your report. (state the reason)
 
--> The teacher noticed the unusual behaviour and checked in with the student. (noticed the behaviour)
-
--> We tested the functionality of the login page on both mobile and desktop browsers. (tested functionality)
+-> Please answer the question directly so we can move to the next point. (please answer)
 
 -> We need to identify which factor caused the sudden drop in sales. (which factor)
 
@@ -246,10 +242,6 @@
 
 -> The researchers plan to conduct a survey among local commuters next month. (conduct survey)
 
--> Instead of asking me, you answer what you would do in that situation. (you answer)
-
--> Please answer the question directly so we can move to the next point. (please answer)
-
 -> Solving that difficult bug gave me a real sense of achievement. (sense of achievement)
 
 -> She spent Sunday evening folding clothes and putting them in the wardrobe. (folding clothes)
@@ -262,11 +254,7 @@
 
 -> Bright colors help the warning signs stand out against the background. (stand out)
 
--> She speaks well in public and explains complex ideas clearly. (speaks well)
-
 -> Could you read out the phone number slowly so I can write it down? (read out)
-
--> Good leaders show empathy when team members face personal challenges. (show empathy)
 
 -> Nobody wants to lose dignity over a petty argument in public. (lose dignity)
 
@@ -294,8 +282,6 @@
 
 -> Many people get anxious before speaking in front of a large crowd. (get anxious)
 
--> On a whole, the workshop went smoothly and participants liked the sessions. (on a whole)
-
 -> Let the doctor know immediately if you start experiencing pain in your lower back. (experiencing pain)
 
 -> The stitches on the hem have loosened after repeated wear. (have loosened)
@@ -303,8 +289,6 @@
 -> A few stitches on the pocket have opened up and need mending. (have opened up)
 
 -> The stitches along the side seam have come open. (have come open)
-
--> Research teams continue to extend the boundaries of battery storage technology. (extend boundaries)
 
 -> Cycling is an affordable mode of transport for short daily commutes. (mode of transport)
 
