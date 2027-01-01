@@ -276,8 +276,6 @@
 
 -> It is a human tendency to put off difficult tasks until the last minute. (human tendency)
 
--> Walking barefoot on the cool floor felt refreshing after a long day. (barefoot)
-
 -> My phone is about to run out of battery, so I need a charger soon. (run out of)
 
 -> Doctors ruled out a fracture after looking at the X-ray. (ruled out)
@@ -295,8 +293,6 @@
 -> Each witness gave a slightly different version of the story. (version of story)
 
 -> You will see access denied if your account does not have permission for that folder. (access denied)
-
--> Although it was raining heavily, they still went out for their evening walk. (Although)
 
 -> Try to go to bed before eleven so you feel rested tomorrow. (go to bed)
 
@@ -322,5 +318,5 @@
 
 -> Changing the schedule too suddenly might affect the rest of the team's plans. (might affect)
 
--> I believe we can finish the setup before noon if we stay focused. (I believe)
+-> I believe we can finish the setup before noon if we stay focused. 
 
