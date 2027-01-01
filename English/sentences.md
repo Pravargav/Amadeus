@@ -154,66 +154,126 @@
 
 -> Hi Shilpa, are you awake, or have I woken you up?
 
-* Finishing the marathon gave her a deep sense of happiness. (sense of happiness)
-* Practicing the presentation beforehand gave him a strong sense of confidence. (sense of confidence)
-* The power went out all over the building during the storm. (all over)
-* He tried to hide his mistake instead of reporting it right away. (cover up)
-* They used a thick coat of paint to hide the stains on the wall. (cover up)
-* The loud music slowly faded away as we walked down the street. (faded away)
-* Reliable internet is a business essential for our remote team. (business essential)
-* She took off her wet clothes as soon as she got home. (took off)
-* Please take off your shoes before stepping onto the mat. (took off)
-* One button has come off my shirt and needs to be stitched back. (come off)
-* The seam on the sleeve has come off after washing. (come off)
-* The two teammates helped each other finish the project on time. (each other)
-* Members of the community support one another during tough times. (one another)
-* The company opened a new manufacturing facility outside the city. (manufacturing facility)
-* The checkout screen is displaying an error whenever I enter my card. (displaying error)
-* That function throws an error if the input field is left blank. (throws error)
-* Firefighters quickly put out the fire before it spread to nearby houses. (put out)
-* Older desktop models are being phased out in favor of laptops. (phased out)
-* Our time on the call has run out, so let's wrap up quickly. (run out)
-* The wooden beams carry the weight of the entire roof. (carry the weight)
-* Check whether this rack can handle the weight of heavy storage boxes. (handle weight)
-* Make sure the hook is strong enough to hold the weight of the mirror. (hold the weight)
-* Our team follows a strict naming convention for all project files. (naming convention)
-* A few months passed before they finally received approval for the plan. (months passed)
-* We could hear vehicles passing on the highway late at night. (vehicles passing)
-* Look at the status bar at the bottom of the screen to see if you are online. (status bar)
-* The progress bar shows that the file upload is almost complete. (progress bar)
-* We have not seen such a level of scarcity of clean water in this area for years. (such level of scarcity)
-* Clear communication played a major role in solving the dispute. (played role)
-* The IT team had to revoke access for former contractors. (revoke access)
-* She felt proud representing her country at the international tournament. (representing country)
-* Heavy rain caused water to stagnate in the low-lying yard. (water stagnate)
-* Mosquitoes often breed in stagnating water left in open containers. (stagnating water)
-* The manager stated that the new policy starts next Monday. (stated that)
-* Please state the reason for the delay in your report. (state the reason)
-* The teacher noticed the unusual behaviour and checked in with the student. (noticed the behaviour)
-* We tested the functionality of the login page on both mobile and desktop browsers. (tested functionality)
-* We need to identify which factor caused the sudden drop in sales. (which factor)
-* Tell me which aspect of the design you want to revise first. (which aspect)
-* Let's check which category this expense belongs to in the budget. (which category)
-* Could you clarify which criteria are used to select the winners? (which criteria)
-* The company issued a statement denying the false claim circulating online. (false claim)
-* I have called them several times today, but no one answered. (several times)
-* Forgetting a small detail is not a big deal as long as we fix it now. (big deal)
-* I cannot lend money this week because my savings are tied up. (lend money)
-* The intensity of the rain increased suddenly around noon. (intensity of rain)
-* Grab a cloth and dust off the bookshelf before putting the books back. (dust off)
-* The researchers plan to conduct a survey among local commuters next month. (conduct survey)
-* Instead of asking me, you answer what you would do in that situation. (you answer)
-* Please answer the question directly so we can move to the next point. (please answer)
-* Solving that difficult bug gave me a real sense of achievement. (sense of achievement)
-* She spent Sunday evening folding clothes and putting them in the wardrobe. (folding clothes)
-* He was brought up by his grandparents in a quiet town. (brought up)
-* The captain decided to place a fielder near the boundary for the last over. (place a fielder)
-* The union called off the strike after reaching an agreement with management. (called off)
-* Bright colors help the warning signs stand out against the background. (stand out)
-* She speaks well in public and explains complex ideas clearly. (speaks well)
-* Could you read out the phone number slowly so I can write it down? (read out)
-* Good leaders show empathy when team members face personal challenges. (show empathy)
-* Nobody wants to lose dignity over a petty argument in public. (lose dignity)
+-> Finishing the marathon gave her a deep sense of happiness. (sense of happiness)
+
+-> Practicing the presentation beforehand gave him a strong sense of confidence. (sense of confidence)
+
+-> The power went out all over the building during the storm. (all over)
+
+-> He tried to hide his mistake instead of reporting it right away. (cover up)
+
+-> They used a thick coat of paint to hide the stains on the wall. (cover up)
+
+-> The loud music slowly faded away as we walked down the street. (faded away)
+
+-> Reliable internet is a business essential for our remote team. (business essential)
+
+-> She took off her wet clothes as soon as she got home. (took off)
+
+-> Please take off your shoes before stepping onto the mat. (took off)
+
+-> One button has come off my shirt and needs to be stitched back. (come off)
+
+-> The seam on the sleeve has come off after washing. (come off)
+
+-> The two teammates helped each other finish the project on time. (each other)
+
+-> Members of the community support one another during tough times. (one another)
+
+-> The company opened a new manufacturing facility outside the city. (manufacturing facility)
+
+-> The checkout screen is displaying an error whenever I enter my card. (displaying error)
+
+-> That function throws an error if the input field is left blank. (throws error)
+
+-> Firefighters quickly put out the fire before it spread to nearby houses. (put out)
+
+-> Older desktop models are being phased out in favor of laptops. (phased out)
+
+-> Our time on the call has run out, so let's wrap up quickly. (run out)
+
+-> The wooden beams carry the weight of the entire roof. (carry the weight)
+
+-> Check whether this rack can handle the weight of heavy storage boxes. (handle weight)
+
+-> Make sure the hook is strong enough to hold the weight of the mirror. (hold the weight)
+
+-> Our team follows a strict naming convention for all project files. (naming convention)
+
+-> A few months passed before they finally received approval for the plan. (months passed)
+
+-> We could hear vehicles passing on the highway late at night. (vehicles passing)
+
+-> Look at the status bar at the bottom of the screen to see if you are online. (status bar)
+
+-> The progress bar shows that the file upload is almost complete. (progress bar)
+
+-> We have not seen such a level of scarcity of clean water in this area for years. (such level of scarcity)
+  
+-> Clear communication played a major role in solving the dispute. (played role)
+
+-> The IT team had to revoke access for former contractors. (revoke access)
+
+-> She felt proud representing her country at the international tournament. (representing country)
+
+-> Heavy rain caused water to stagnate in the low-lying yard. (water stagnate)
+
+-> Mosquitoes often breed in stagnating water left in open containers. (stagnating water)
+
+-> The manager stated that the new policy starts next Monday. (stated that)
+
+-> Please state the reason for the delay in your report. (state the reason)
+
+-> The teacher noticed the unusual behaviour and checked in with the student. (noticed the behaviour)
+
+-> We tested the functionality of the login page on both mobile and desktop browsers. (tested functionality)
+
+-> We need to identify which factor caused the sudden drop in sales. (which factor)
+
+-> Tell me which aspect of the design you want to revise first. (which aspect)
+
+-> Let's check which category this expense belongs to in the budget. (which category)
+
+-> Could you clarify which criteria are used to select the winners? (which criteria)
+
+-> The company issued a statement denying the false claim circulating online. (false claim)
+
+-> I have called them several times today, but no one answered. (several times)
+
+-> Forgetting a small detail is not a big deal as long as we fix it now. (big deal)
+
+-> I cannot lend money this week because my savings are tied up. (lend money)
+
+-> The intensity of the rain increased suddenly around noon. (intensity of rain)
+
+-> Grab a cloth and dust off the bookshelf before putting the books back. (dust off)
+
+-> The researchers plan to conduct a survey among local commuters next month. (conduct survey)
+
+-> Instead of asking me, you answer what you would do in that situation. (you answer)
+
+-> Please answer the question directly so we can move to the next point. (please answer)
+
+-> Solving that difficult bug gave me a real sense of achievement. (sense of achievement)
+
+-> She spent Sunday evening folding clothes and putting them in the wardrobe. (folding clothes)
+
+-> He was brought up by his grandparents in a quiet town. (brought up)
+
+-> The captain decided to place a fielder near the boundary for the last over. (place a fielder)
+
+-> The union called off the strike after reaching an agreement with management. (called off)
+
+-> Bright colors help the warning signs stand out against the background. (stand out)
+
+-> She speaks well in public and explains complex ideas clearly. (speaks well)
+
+-> Could you read out the phone number slowly so I can write it down? (read out)
+
+-> Good leaders show empathy when team members face personal challenges. (show empathy)
+
+-> Nobody wants to lose dignity over a petty argument in public. (lose dignity)
+
 * It is a human tendency to put off difficult tasks until the last minute. (human tendency)
 * Walking barefoot on the cool floor felt refreshing after a long day. (barefoot)
 * My phone is about to run out of battery, so I need a charger soon. (run out of)
