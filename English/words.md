@@ -1142,6 +1142,8 @@ solace (getting comfort, console-giving comfort)
 
 shameful 
 
+sevaral
+
 salutation
 
 sustain
@@ -1257,6 +1259,8 @@ vague(unclear)
 verbal
 
 virtue
+
+various
 
 vintage
 
