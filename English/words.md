@@ -160,6 +160,8 @@ bragging(boasting)
  
 blabber
 
+barefoot
+
 barrier(addankii)
 
 bankrupt
