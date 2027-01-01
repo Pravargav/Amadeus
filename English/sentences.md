@@ -1,3 +1,33 @@
+-> Skipping meals may lead to low energy and trouble concentrating later in the day. (may lead)
+
+-> Changing the schedule too suddenly might affect the rest of the team's plans. (might affect)
+
+-> Try not to stress out over small deadlines—just take them one by one. (stress out)
+
+-> Many people get anxious before speaking in front of a large crowd. (get anxious)
+
+-> Enter your desired location in the search box to see nearby listings. (desired location)
+
+-> Select your desired item from the menu to view full details. (desired item)
+
+-> Look at the status bar at the bottom of the screen to see if you are online. (status bar)
+
+-> The progress bar shows that the file upload is almost complete. (progress bar)
+
+-> Heavy rain caused water to stagnate in the low-lying yard. (water stagnate)
+
+-> Mosquitoes often breed in stagnating water left in open containers. (stagnating water)
+
+-> The checkout screen is displaying an error whenever I enter my card. (displaying error)
+
+-> That function throws an error if the input field is left blank. (throws error)
+
+-> Finishing the marathon gave her a deep sense of happiness. (sense of happiness)
+
+-> Practicing the presentation beforehand gave him a strong sense of confidence. (sense of confidence)
+
+-> Solving that difficult bug gave me a real sense of achievement. (sense of achievement)
+
 -> He jumped off the table.(Movement from a surface - top → down)
 
 -> She fell off the bike.(Movement from a surface - top → down)
@@ -12,6 +42,20 @@
 
 -> She drove through the market. (inside the market area i.e. through means go inside and come out.)
 
+-> She took off her wet clothes as soon as she got home. (took off)
+
+-> Please take off your shoes before stepping onto the mat. (took off)
+
+-> One button has come off my shirt and needs to be stitched back. (come off)
+
+-> The seam on the sleeve has come off after washing. (come off)
+
+-> The stitches on the hem have loosened after repeated wear. (have loosened)
+
+-> A few stitches on the pocket have opened up and need mending. (have opened up)
+
+-> The stitches along the side seam have come open. (have come open)
+
 -> Are you alright? 
 
 -> Are you feeling better now? 
@@ -23,6 +67,10 @@
 -> Which company's building is this?
 
 -> Did he go to the office?
+
+-> The two teammates helped each other finish the project on time. (each other)
+
+-> Members of the community support one another during tough times. (one another)
 
 -> The tyres sank into the ground under the truck's weight.
 
@@ -88,6 +136,12 @@
 
 -> The website won't open/is'nt loading.
 
+-> The manager stated that the new policy starts next Monday. (stated that)
+
+-> Please state the reason for the delay in your report. (state the reason)
+
+-> Please answer the question directly so we can move to the next point. (please answer)
+
 -> She is making false allegations.
 
 -> While walking, I came across/encountered Suresh.
@@ -112,6 +166,14 @@
 
 -> I skidded across the ground and scraped my skin. The outer layer peeled off, leaving a raw wound.
 
+-> We need to identify which factor caused the sudden drop in sales. (which factor)
+
+-> Tell me which aspect of the design you want to revise first. (which aspect)
+
+-> Let's check which category this expense belongs to in the budget. (which category)
+
+-> Could you clarify which criteria are used to select the winners? (which criteria)
+
 -> She adjusted the blanket to set it right on the bed.
 
 -> I increased one unit of of speed.
@@ -126,6 +188,12 @@
 
 -> Kindly state/share the reason.
 
+-> The wooden beams carry the weight of the entire roof. (carry the weight)
+
+-> Check whether this rack can handle the weight of heavy storage boxes. (handle weight)
+
+-> Make sure the hook is strong enough to hold the weight of the mirror. (hold the weight)
+
 -> He hasn’t been to the office for the last two months.
 
 -> He hasn't visited the office for last two months.( use 'visited' in place of 'been to')
@@ -139,6 +207,8 @@
 -> Throw the stone into the bucket. (If you're tossing it into the bucket.)
 
 -> The PCs have failed. 
+
+-> The power went out all over the building during the storm. (all over)
 
 -> He ran fast to catch the train. 
 
@@ -156,37 +226,13 @@
 
 -> Hi Shilpa, are you awake, or have I woken you up?
 
--> Finishing the marathon gave her a deep sense of happiness. (sense of happiness)
-
--> Practicing the presentation beforehand gave him a strong sense of confidence. (sense of confidence)
-
--> The power went out all over the building during the storm. (all over)
-
 -> He tried to hide his mistake instead of reporting it right away. (cover up)
-
--> They used a thick coat of paint to hide the stains on the wall. (cover up)
 
 -> The loud music slowly faded away as we walked down the street. (faded away)
 
 -> Reliable internet is a business essential for our remote team. (business essential)
 
--> She took off her wet clothes as soon as she got home. (took off)
-
--> Please take off your shoes before stepping onto the mat. (took off)
-
--> One button has come off my shirt and needs to be stitched back. (come off)
-
--> The seam on the sleeve has come off after washing. (come off)
-
--> The two teammates helped each other finish the project on time. (each other)
-
--> Members of the community support one another during tough times. (one another)
-
 -> The company opened a new manufacturing facility outside the city. (manufacturing facility)
-
--> The checkout screen is displaying an error whenever I enter my card. (displaying error)
-
--> That function throws an error if the input field is left blank. (throws error)
 
 -> Firefighters quickly put out the fire before it spread to nearby houses. (put out)
 
@@ -194,45 +240,17 @@
 
 -> Our time on the call has run out, so let's wrap up quickly. (run out)
 
--> The wooden beams carry the weight of the entire roof. (carry the weight)
-
--> Check whether this rack can handle the weight of heavy storage boxes. (handle weight)
-
--> Make sure the hook is strong enough to hold the weight of the mirror. (hold the weight)
-
 -> Our team follows a strict naming convention for all project files. (naming convention)
 
 -> A few months passed before they finally received approval for the plan. (months passed)
 
 -> We could hear vehicles passing on the highway late at night. (vehicles passing)
-
--> Look at the status bar at the bottom of the screen to see if you are online. (status bar)
-
--> The progress bar shows that the file upload is almost complete. (progress bar)
   
 -> Clear communication played a major role in solving the dispute. (played role)
 
 -> The IT team had to revoke access for former contractors. (revoke access)
 
 -> She felt proud representing her country at the international tournament. (representing country)
-
--> Heavy rain caused water to stagnate in the low-lying yard. (water stagnate)
-
--> Mosquitoes often breed in stagnating water left in open containers. (stagnating water)
-
--> The manager stated that the new policy starts next Monday. (stated that)
-
--> Please state the reason for the delay in your report. (state the reason)
-
--> Please answer the question directly so we can move to the next point. (please answer)
-
--> We need to identify which factor caused the sudden drop in sales. (which factor)
-
--> Tell me which aspect of the design you want to revise first. (which aspect)
-
--> Let's check which category this expense belongs to in the budget. (which category)
-
--> Could you clarify which criteria are used to select the winners? (which criteria)
 
 -> The company issued a statement denying the false claim circulating online. (false claim)
 
@@ -241,8 +259,6 @@
 -> Grab a cloth and dust off the bookshelf before putting the books back. (dust off)
 
 -> The researchers plan to conduct a survey among local commuters next month. (conduct survey)
-
--> Solving that difficult bug gave me a real sense of achievement. (sense of achievement)
 
 -> She spent Sunday evening folding clothes and putting them in the wardrobe. (folding clothes)
 
@@ -268,33 +284,17 @@
 
 -> Let's step back from the argument and look at the facts calmly. (step back)
 
--> Enter your desired location in the search box to see nearby listings. (desired location)
-
--> Select your desired item from the menu to view full details. (desired item)
-
 -> Each witness gave a slightly different version of the story. (version of story)
 
 -> You will see access denied if your account does not have permission for that folder. (access denied)
 
 -> Try to go to bed before eleven so you feel rested tomorrow. (go to bed)
 
--> Try not to stress out over small deadlines—just take them one by one. (stress out)
-
--> Many people get anxious before speaking in front of a large crowd. (get anxious)
-
 -> Let the doctor know immediately if you start experiencing pain in your lower back. (experiencing pain)
-
--> The stitches on the hem have loosened after repeated wear. (have loosened)
-
--> A few stitches on the pocket have opened up and need mending. (have opened up)
-
--> The stitches along the side seam have come open. (have come open)
 
 -> Cycling is an affordable mode of transport for short daily commutes. (mode of transport)
 
--> Skipping meals may lead to low energy and trouble concentrating later in the day. (may lead)
 
--> Changing the schedule too suddenly might affect the rest of the team's plans. (might affect)
 
 
 
